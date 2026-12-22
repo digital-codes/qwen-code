@@ -28,7 +28,7 @@
     "ajv": "^8.18.0",
     "commander": "14.0.0",
     "express": "5.1.0",
-    "fast-xml-parser": "5.8.0",
+    "fast-xml-parser": "5.12.1",
     "mobilewright": "^0.0.53",
     "qs": "6.17.1",
     "zod": "^4.6.6",
