@@ -21,7 +21,7 @@
   ],
   "dependencies": {
     "@qwen-code/resource": "file:../resource",
-    "@anthropic-ai/sdk": "^0.81.0",
+    "@anthropic-ai/sdk": "^0.91.1",
     "@google/genai": "1.30.0",
     "@lydell/node-pty": "1.1.0",
     "@modelcontextprotocol/client": "2.2.0",
