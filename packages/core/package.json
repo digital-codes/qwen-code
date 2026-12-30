@@ -157,7 +157,7 @@
     "jsonrepair": "^3.13.0",
     "marked": "^15.0.12",
     "mime": "4.0.7",
-    "minimatch": "^11.0.8",
+    "minimatch": "^11.0.25",
     "mnemonist": "^0.40.3",
     "openai": "5.11.0",
     "picomatch": "^4.0.1",
